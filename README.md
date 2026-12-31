@@ -96,6 +96,24 @@ A neon terminal types and erases three messages. The panel tilts with each keyst
 
 ---
 
+### Al Rata Alada
+
+<div align="center">
+
+<img src="./al-rata-alada-preview.png" alt="Al Rata Alada V2 with a green terminal and a question mark made of glyphs" width="760">
+
+<br><br>
+
+[![Repository](https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GustavoVitorS/al-rata-alada)
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge&logo=githubpages&logoColor=white)](https://gustavovitors.github.io/al-rata-alada/)
+
+</div>
+
+**Category:** Text / UI  
+A fan tribute to The Batman (2022). Follow the signal and solve the original riddle in English or Brazilian Portuguese.
+
+---
+
 ### Simulation Purple Terminal
 
 <div align="center">
@@ -623,24 +641,6 @@ A vertical burst or explosion effect.
 ---
 
 ## 🧬 Organic, Character & Game Motion
-
-### Al Rata Alada
-
-<div align="center">
-
-<img src="./al-rata-alada-preview.png" alt="Al Rata Alada preview" width="760">
-
-<br><br>
-
-[![Repository](https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GustavoVitorS/al-rata-alada)
-[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge&logo=githubpages&logoColor=white)](https://gustavovitors.github.io/al-rata-alada/)
-
-</div>
-
-**Category:** Creature / Art  
-A character-based visual experiment with motion.
-
----
 
 ### Baby Black Snakes
 
