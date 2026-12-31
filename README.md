@@ -47,7 +47,7 @@ This repository works as a central hub for particle effects, mouse interactions,
 | **Wave Lines** | [Repository](https://github.com/GustavoVitorS/Wave-lines) | [Open Demo](https://gustavovitors.github.io/wave-lines/) |
 | **Baby Black Snakes** | [Repository](https://github.com/GustavoVitorS/Baby-Black-Snakes) | [Open Demo](https://gustavovitors.github.io/baby-black-snakes/) |
 | **Rotating Particles** | [Repository](https://github.com/GustavoVitorS/Rotating-particles) | [Open Demo](https://gustavovitors.github.io/Rotating-particles/) |
-| **Infinity Hypnotize** | [Repository]() | [Open Demo]() |
+| **Infinity Hypnotize** | [Repository](https://github.com/GustavoVitorS/infinity-hypnotize) | [Open Demo](https://gustavovitors.github.io/infinity-hypnotize/) |
 | **Vertical Explosion** | [Repository](https://github.com/GustavoVitorS/vertical-explosion) | [Open Demo](https://gustavovitors.github.io/vertical-explosion/) |
 | **Cubes and Gravity** | [Repository](https://github.com/GustavoVitorS/Cubes-and-Gravity) | [Open Demo](https://gustavovitors.github.io/Cubes-and-Gravity/) |
 | **Blue JS Background** | [Repository](https://github.com/GustavoVitorS/Blue-JS-Background) | [Open Demo](https://gustavovitors.github.io/Blue-JS-Background/) |
