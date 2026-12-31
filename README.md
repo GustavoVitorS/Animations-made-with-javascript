@@ -156,7 +156,7 @@ A no-signal glitch-inspired visual effect.
 
 <div align="center">
 
-<img src="./polka-dots-animation-preview.png" alt="Polka Dots Animation preview" width="760">
+<img src="./polka-dots-animation-preview.png" alt="Polka Dots V2 with glowing dots on a midnight blue background" width="760">
 
 <br><br>
 
@@ -166,7 +166,7 @@ A no-signal glitch-inspired visual effect.
 </div>
 
 **Category:** Particles / Patterns  
-Animated dots and rhythmic pattern motion.
+Colorful dots bounce across a responsive canvas. Click or tap to send a wave of light through them.
 
 ---
 
