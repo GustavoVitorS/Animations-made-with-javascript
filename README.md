@@ -45,7 +45,7 @@ This repository works as a central hub for particle effects, mouse interactions,
 | **Brain of a Genius** | [Repository](https://github.com/GustavoVitorS/Brain-of-a-Genius) | [Open Demo](https://gustavovitors.github.io/brain-of-a-genius/) |
 | **Particles JS Background** | [Repository](https://github.com/GustavoVitorS/Particles-JS_Background) | [Open Demo](https://gustavovitors.github.io/Particles-JS_Background/) |
 | **Wave Lines** | [Repository](https://github.com/GustavoVitorS/Wave-lines) | [Open Demo](https://gustavovitors.github.io/wave-lines/) |
-| **Baby Black Snakes** | [Repository](https://github.com/GustavoVitorS/Baby-Black-Snakes) | [Open Demo]() |
+| **Baby Black Snakes** | [Repository](https://github.com/GustavoVitorS/Baby-Black-Snakes) | [Open Demo](https://gustavovitors.github.io/baby-black-snakes/) |
 | **Rotating Particles** | [Repository](https://github.com/GustavoVitorS/Rotating-particles) | [Open Demo](https://gustavovitors.github.io/Rotating-particles/) |
 | **Infinity Hypnotize** | [Repository]() | [Open Demo]() |
 | **Vertical Explosion** | [Repository](https://github.com/GustavoVitorS/vertical-explosion) | [Open Demo](https://gustavovitors.github.io/vertical-explosion/) |
