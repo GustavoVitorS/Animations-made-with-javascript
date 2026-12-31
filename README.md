@@ -82,17 +82,17 @@ This repository works as a central hub for particle effects, mouse interactions,
 
 <div align="center">
 
-<img src="./typing-animation-preview.png" alt="Typing Animation preview" width="760">
+<img src="./typing-animation-preview.png" alt="Typing V2 with a neon cursor and perspective warp" width="760">
 
 <br><br>
 
-[![Repository](https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GustavoVitorS/Typing-animation)
-[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge&logo=githubpages&logoColor=white)](https://gustavovitors.github.io/Typing-animation/)
+[![Repository](https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GustavoVitorS/Typing)
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge&logo=githubpages&logoColor=white)](https://gustavovitors.github.io/Typing/)
 
 </div>
 
 **Category:** Text / UI  
-Typing effect and code-like text animation.
+A neon terminal types and erases three messages. The panel tilts with each keystroke and reflects the glowing cursor below.
 
 ---
 
