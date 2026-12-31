@@ -62,7 +62,7 @@ This repository works as a central hub for particle effects, mouse interactions,
 | **JS Animation Circle** | [Repository](https://github.com/GustavoVitorS/js-animation-circle) | [Open Demo](https://gustavovitors.github.io/js-animation-circle/) |
 | **Text JS** | [Repository](https://github.com/GustavoVitorS/Text-JS) | [Open Demo](https://gustavovitors.github.io/Text-JS/) |
 | **Black Hole Devouring Stars** | [Repository](https://github.com/GustavoVitorS/Black-Hole-Devouring-Stars) | [Open Demo](https://gustavovitors.github.io/Black-hole-devouring-stars/) |
-| **Box RGB JS Animation** | [Repository](https://github.com/GustavoVitorS/Box-RGB-JS-Animation) | [Open Demo](https://gustavovitors.github.io/Box-RGB-JS-Animation/) |
+| **Box RGB JS Animation** | [Repository](https://github.com/GustavoVitorS/Box-RGB-JS-Animation) | [Open Demo](https://gustavovitors.github.io/Box-rgb-js-animation/) |
 | **Particles Colliding JS** | [Repository](https://github.com/GustavoVitorS/Particles_Colliding_Js) | [Open Demo]() |
 | **JS Infinite Runner** | [Repository]() | [Open Demo]() |
 | **JS Dark Sphere** | [Repository](https://github.com/GustavoVitorS/JS-Dark-Sphere) | [Open Demo](https://gustavovitors.github.io/JS-Dark-Sphere/) |
