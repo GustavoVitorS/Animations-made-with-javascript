@@ -63,8 +63,8 @@ This repository works as a central hub for particle effects, mouse interactions,
 | **Text JS** | [Repository](https://github.com/GustavoVitorS/Text-JS) | [Open Demo](https://gustavovitors.github.io/Text-JS/) |
 | **Black Hole Devouring Stars** | [Repository](https://github.com/GustavoVitorS/Black-Hole-Devouring-Stars) | [Open Demo](https://gustavovitors.github.io/Black-hole-devouring-stars/) |
 | **Box RGB JS Animation** | [Repository](https://github.com/GustavoVitorS/Box-RGB-JS-Animation) | [Open Demo](https://gustavovitors.github.io/Box-rgb-js-animation/) |
-| **Particles Colliding JS** | [Repository](https://github.com/GustavoVitorS/Particles_Colliding_Js) | [Open Demo]() |
-| **JS Infinite Runner** | [Repository]() | [Open Demo]() |
+| **Particles Colliding JS** | [Repository](https://github.com/GustavoVitorS/Particles-Colliding-Js) | [Open Demo](https://gustavovitors.github.io/Particles-Colliding-Js/) |
+| **JS Infinite Runner** | [Repository](https://github.com/GustavoVitorS/JS-Infinite-Runner) | [Open Demo](https://gustavovitors.github.io/JS-Infinite-Runner/) |
 | **JS Dark Sphere** | [Repository](https://github.com/GustavoVitorS/JS-Dark-Sphere) | [Open Demo](https://gustavovitors.github.io/JS-Dark-Sphere/) |
 | **Bacteria Animation V2** | [Repository](https://github.com/GustavoVitorS/Bacteria-Animation-V2) | [Open Demo](https://gustavovitors.github.io/Bacteria-Animation-V2/) |
 | **Falling into the Infinite Runner** | [Repository](https://github.com/GustavoVitorS/Falling-into-the-infinite-runner) | [Open Demo](https://gustavovitors.github.io/Falling-into-the-infinite-runner/) |
