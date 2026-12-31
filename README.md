@@ -356,17 +356,17 @@ Interactive movement following or reacting to the pointer.
 
 <div align="center">
 
-<img src="./fluid-simulation-js-preview.png" alt="Fluid Simulation JS preview" width="760">
+<img src="./fluid-simulation-js-preview.png" alt="Fluid Simulation V2 with cyan, violet and pink currents" width="760">
 
 <br><br>
 
 [![Repository](https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GustavoVitorS/Fluid-Simulation-JS)
-[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge&logo=githubpages&logoColor=white)](https://gustavovitors.github.io/Fluid-Simulation-JS/)
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge&logo=githubpages&logoColor=white)](https://gustavovitors.github.io/fluid-simulation-JS/)
 
 </div>
 
 **Category:** Simulation  
-Fluid-like motion and dynamic visual flow.
+Tap to release ink, drag to steer the currents or use several fingers to create swirling streams of color.
 
 ---
 
