@@ -554,17 +554,17 @@ A rotating visual experiment with hypnotic motion.
 
 <div align="center">
 
-<img src="./cloud-animation-preview.png" alt="Cloud Animation preview" width="760">
+<img src="./cloud-animation-preview.png" alt="Cloud Animation V2 with sunlit cumulus clouds and interactive wind controls" width="760">
 
 <br><br>
 
 [![Repository](https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GustavoVitorS/Cloud-Animation)
-[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge&logo=githubpages&logoColor=white)](https://gustavovitors.github.io/Cloud-Animation/)
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge&logo=githubpages&logoColor=white)](https://gustavovitors.github.io/cloud-animation/)
 
 </div>
 
 **Category:** Atmosphere  
-Animated cloud movement and sky ambience.
+Drag the clouds, reverse the wind or watch the sky shift from daylight to sunset and night.
 
 ---
 
