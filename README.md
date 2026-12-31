@@ -61,7 +61,7 @@ This repository works as a central hub for particle effects, mouse interactions,
 | **Mouse Generated Particles** | [Repository](https://github.com/GustavoVitorS/Mouse-generated-particles) | [Open Demo](https://gustavovitors.github.io/Mouse-generated-particles/) |
 | **JS Animation Circle** | [Repository](https://github.com/GustavoVitorS/js-animation-circle) | [Open Demo](https://gustavovitors.github.io/js-animation-circle/) |
 | **Text JS** | [Repository](https://github.com/GustavoVitorS/Text-JS) | [Open Demo](https://gustavovitors.github.io/Text-JS/) |
-| **Black Hole Devouring Stars** | [Repository](https://github.com/GustavoVitorS/Black-Hole-Devouring-Stars) | [Open Demo](https://gustavovitors.github.io/Black-Hole-Devouring-Stars/) |
+| **Black Hole Devouring Stars** | [Repository](https://github.com/GustavoVitorS/Black-Hole-Devouring-Stars) | [Open Demo](https://gustavovitors.github.io/Black-hole-devouring-stars/) |
 | **Box RGB JS Animation** | [Repository](https://github.com/GustavoVitorS/Box-RGB-JS-Animation) | [Open Demo](https://gustavovitors.github.io/Box-RGB-JS-Animation/) |
 | **Particles Colliding JS** | [Repository](https://github.com/GustavoVitorS/Particles_Colliding_Js) | [Open Demo]() |
 | **JS Infinite Runner** | [Repository]() | [Open Demo]() |
