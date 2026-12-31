@@ -354,17 +354,17 @@ A clean line-based motion experiment.
 
 <div align="center">
 
-<img src="./behind-the-mouse-preview.png" alt="Behind The Mouse preview" width="760">
+<img src="./behind-the-mouse-preview.png" alt="Behind The Mouse V2 with adjustable neon trails" width="760">
 
 <br><br>
 
 [![Repository](https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GustavoVitorS/Behind-The-Mouse)
-[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge&logo=githubpages&logoColor=white)](https://gustavovitors.github.io/Behind-The-Mouse/)
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge&logo=githubpages&logoColor=white)](https://gustavovitors.github.io/behind-the-mouse/)
 
 </div>
 
 **Category:** Interaction  
-Interactive movement following or reacting to the pointer.
+Choose 1 to 150 luminous trails. Move the mouse or drag several fingers to split the lines into separate orbits.
 
 ---
 
