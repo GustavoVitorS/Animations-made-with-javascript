@@ -540,7 +540,7 @@ Shift the optical center and tap to reverse the color sequence of the spiral dis
 
 <br><br>
 
-[![Repository](https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GustavoVitorS/Hyponitic_Rotation)
+[![Repository](https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GustavoVitorS/hyponitic-rotation)
 [![Live Demo](https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge&logo=githubpages&logoColor=white)](https://gustavovitors.github.io/hyponitic-rotation/)
 
 </div>
