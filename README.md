@@ -39,13 +39,13 @@ This repository works as a central hub for particle effects, mouse interactions,
 | **Al Rata Alada** | [Repository](https://github.com/GustavoVitorS/al-rata-alada) | [Open Demo](https://gustavovitors.github.io/al-rata-alada/) |
 | **Behind The Mouse** | [Repository](https://github.com/GustavoVitorS/Behind-The-Mouse) | [Open Demo](https://gustavovitors.github.io/behind-the-mouse/) |
 | **Cloud Animation** | [Repository](https://github.com/GustavoVitorS/Cloud-Animation) | [Open Demo](https://gustavovitors.github.io/cloud-animation/) |
-| **Simulation Purple Terminal** | [Repository](https://github.com/GustavoVitorS/Simulation-Purple-Terminal) | [Open Demo](https://gustavovitors.github.io/Simulation-purple-terminal/) |
+| **Simulation Purple Terminal** | [Repository](https://github.com/GustavoVitorS/Simulation-purple-terminal) | [Open Demo](https://gustavovitors.github.io/Simulation-purple-terminal/) |
 | **Fireball** | [Repository](https://github.com/GustavoVitorS/Fireball) | [Open Demo](https://gustavovitors.github.io/Fireball/) |
 | **Sun** | [Repository](https://github.com/GustavoVitorS/Sun) | [Open Demo](https://gustavovitors.github.io/Sun/) |
-| **Brain of a Genius** | [Repository](https://github.com/GustavoVitorS/Brain-of-a-Genius) | [Open Demo](https://gustavovitors.github.io/brain-of-a-genius/) |
+| **Brain of a Genius** | [Repository](https://github.com/GustavoVitorS/brain-of-a-genius) | [Open Demo](https://gustavovitors.github.io/brain-of-a-genius/) |
 | **Particles JS Background** | [Repository](https://github.com/GustavoVitorS/Particles-JS_Background) | [Open Demo](https://gustavovitors.github.io/Particles-JS_Background/) |
-| **Wave Lines** | [Repository](https://github.com/GustavoVitorS/Wave-lines) | [Open Demo](https://gustavovitors.github.io/wave-lines/) |
-| **Baby Black Snakes** | [Repository](https://github.com/GustavoVitorS/Baby-Black-Snakes) | [Open Demo](https://gustavovitors.github.io/baby-black-snakes/) |
+| **Wave Lines** | [Repository](https://github.com/GustavoVitorS/wave-lines) | [Open Demo](https://gustavovitors.github.io/wave-lines/) |
+| **Baby Black Snakes** | [Repository](https://github.com/GustavoVitorS/baby-black-snakes) | [Open Demo](https://gustavovitors.github.io/baby-black-snakes/) |
 | **Rotating Particles** | [Repository](https://github.com/GustavoVitorS/Rotating-particles) | [Open Demo](https://gustavovitors.github.io/Rotating-particles/) |
 | **Infinity Hypnotize** | [Repository](https://github.com/GustavoVitorS/infinity-hypnotize) | [Open Demo](https://gustavovitors.github.io/infinity-hypnotize/) |
 | **Vertical Explosion** | [Repository](https://github.com/GustavoVitorS/vertical-explosion) | [Open Demo](https://gustavovitors.github.io/vertical-explosion/) |
@@ -53,7 +53,7 @@ This repository works as a central hub for particle effects, mouse interactions,
 | **Blue JS Background** | [Repository](https://github.com/GustavoVitorS/Blue-JS-Background) | [Open Demo](https://gustavovitors.github.io/Blue-JS-Background/) |
 | **Hyponitic Rotation** | [Repository](https://github.com/GustavoVitorS/hyponitic-rotation) | [Open Demo](https://gustavovitors.github.io/hyponitic-rotation/) |
 | **Traveling Through Hyperspace V2** | [Repository](https://github.com/GustavoVitorS/Traveling-through-hyperspace-V2-JS) | [Open Demo](https://gustavovitors.github.io/Traveling-through-hyperspace-V2-JS/) |
-| **Movement Space** | [Repository](https://github.com/GustavoVitorS/Movement-Space) | [Open Demo](https://gustavovitors.github.io/movement-space/) |
+| **Movement Space** | [Repository](https://github.com/GustavoVitorS/movement-space) | [Open Demo](https://gustavovitors.github.io/movement-space/) |
 | **No Signal** | [Repository](https://github.com/GustavoVitorS/No-signal) | [Open Demo](https://gustavovitors.github.io/No-signal/) |
 | **Storm** | [Repository](https://github.com/GustavoVitorS/Storm) | [Open Demo](https://gustavovitors.github.io/Storm/) |
 | **Particle Spinning JS Animation** | [Repository](https://github.com/GustavoVitorS/Particle-Spinning-JS-Animation) | [Open Demo](https://gustavovitors.github.io/Particle-Spinning-JS-Animation/) |
@@ -61,8 +61,8 @@ This repository works as a central hub for particle effects, mouse interactions,
 | **Mouse Generated Particles** | [Repository](https://github.com/GustavoVitorS/Mouse-generated-particles) | [Open Demo](https://gustavovitors.github.io/Mouse-generated-particles/) |
 | **JS Animation Circle** | [Repository](https://github.com/GustavoVitorS/js-animation-circle) | [Open Demo](https://gustavovitors.github.io/js-animation-circle/) |
 | **Text JS** | [Repository](https://github.com/GustavoVitorS/Text-JS) | [Open Demo](https://gustavovitors.github.io/Text-JS/) |
-| **Black Hole Devouring Stars** | [Repository](https://github.com/GustavoVitorS/Black-Hole-Devouring-Stars) | [Open Demo](https://gustavovitors.github.io/Black-hole-devouring-stars/) |
-| **Box RGB JS Animation** | [Repository](https://github.com/GustavoVitorS/Box-RGB-JS-Animation) | [Open Demo](https://gustavovitors.github.io/Box-rgb-js-animation/) |
+| **Black Hole Devouring Stars** | [Repository](https://github.com/GustavoVitorS/Black-hole-devouring-stars) | [Open Demo](https://gustavovitors.github.io/Black-hole-devouring-stars/) |
+| **Box RGB JS Animation** | [Repository](https://github.com/GustavoVitorS/Box-rgb-js-animation) | [Open Demo](https://gustavovitors.github.io/Box-rgb-js-animation/) |
 | **Particles Colliding JS** | [Repository](https://github.com/GustavoVitorS/Particles-Colliding-Js) | [Open Demo](https://gustavovitors.github.io/Particles-Colliding-Js/) |
 | **JS Infinite Runner** | [Repository](https://github.com/GustavoVitorS/JS-Infinite-Runner) | [Open Demo](https://gustavovitors.github.io/JS-Infinite-Runner/) |
 | **JS Dark Sphere** | [Repository](https://github.com/GustavoVitorS/JS-Dark-Sphere) | [Open Demo](https://gustavovitors.github.io/JS-Dark-Sphere/) |
@@ -118,17 +118,17 @@ A fan tribute to The Batman (2022). Follow the signal and solve the original rid
 
 <div align="center">
 
-<img src="./simulation-purple-terminal-preview.png" alt="Simulation Purple Terminal preview" width="760">
+<img src="./simulation-purple-terminal-preview.jpg" alt="Simulation Purple Terminal interactive preview" width="760">
 
 <br><br>
 
-[![Repository](https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GustavoVitorS/Simulation-Purple-Terminal)
-[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge&logo=githubpages&logoColor=white)](https://gustavovitors.github.io/Simulation-Purple-Terminal/)
+[![Repository](https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GustavoVitorS/Simulation-purple-terminal)
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge&logo=githubpages&logoColor=white)](https://gustavovitors.github.io/Simulation-purple-terminal/)
 
 </div>
 
 **Category:** Text / UI  
-A stylized terminal simulation with a purple identity.
+Steer the violet tunnel and tap to switch the telemetry channel. The log and spectrum are generated locally.
 
 ---
 
@@ -136,7 +136,7 @@ A stylized terminal simulation with a purple identity.
 
 <div align="center">
 
-<img src="./text-js-preview.png" alt="Text JS preview" width="760">
+<img src="./text-js-preview.jpg" alt="Text JS interactive preview" width="760">
 
 <br><br>
 
@@ -146,7 +146,7 @@ A stylized terminal simulation with a purple identity.
 </div>
 
 **Category:** Text / Motion  
-Text-based JavaScript animation or effect.
+Watch Never give up your dreams morph word by word. Tap to advance the phrase and drag to scatter the lettering.
 
 ---
 
@@ -154,17 +154,17 @@ Text-based JavaScript animation or effect.
 
 <div align="center">
 
-<img src="./no-signal-preview.png" alt="No Signal preview" width="760">
+<img src="./no-signal-preview.jpg" alt="No Signal interactive preview" width="760">
 
 <br><br>
 
 [![Repository](https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GustavoVitorS/No_signal)
-[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge&logo=githubpages&logoColor=white)](https://gustavovitors.github.io/No_signal/)
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge&logo=githubpages&logoColor=white)](https://gustavovitors.github.io/No-signal/)
 
 </div>
 
 **Category:** Glitch / UI  
-A no-signal glitch-inspired visual effect.
+Slide the interference band across a CRT test pattern. Tap to switch between signal loss and color calibration.
 
 ---
 
@@ -192,7 +192,7 @@ Colorful dots bounce across a responsive canvas. Click or tap to send a wave of 
 
 <div align="center">
 
-<img src="./particles-js-background-preview.png" alt="Particles JS Background preview" width="760">
+<img src="./particles-js-background-preview.jpg" alt="Particles JS Background interactive preview" width="760">
 
 <br><br>
 
@@ -202,7 +202,7 @@ Colorful dots bounce across a responsive canvas. Click or tap to send a wave of 
 </div>
 
 **Category:** Particles / Background  
-A JavaScript particles background effect.
+Move through the mesh to pull nearby nodes into a cluster. Press to repel them and adjust the link radius.
 
 ---
 
@@ -210,7 +210,7 @@ A JavaScript particles background effect.
 
 <div align="center">
 
-<img src="./particle-spinning-js-animation-preview.png" alt="Particle Spinning JS Animation preview" width="760">
+<img src="./particle-spinning-js-animation-preview.jpg" alt="Particle Spinning JS Animation interactive preview" width="760">
 
 <br><br>
 
@@ -220,7 +220,7 @@ A JavaScript particles background effect.
 </div>
 
 **Category:** Particles / Motion  
-Spinning particles with controlled circular movement.
+Shape a spinning galaxy by steering its axis. Tap to change its spiral winding and adjust the number of arms.
 
 ---
 
@@ -228,7 +228,7 @@ Spinning particles with controlled circular movement.
 
 <div align="center">
 
-<img src="./color-particles-in-mouse-js-preview.png" alt="Color Particles in Mouse JS preview" width="760">
+<img src="./color-particles-in-mouse-js-preview.jpg" alt="Color Particles in Mouse JS interactive preview" width="760">
 
 <br><br>
 
@@ -238,7 +238,7 @@ Spinning particles with controlled circular movement.
 </div>
 
 **Category:** Mouse / Particles  
-Particles generated or influenced by mouse movement.
+Paint with a bundle of colored trails that follow the pointer. Tap to shift the spectrum and vary the trail length.
 
 ---
 
@@ -246,7 +246,7 @@ Particles generated or influenced by mouse movement.
 
 <div align="center">
 
-<img src="./mouse-generated-particles-preview.png" alt="Mouse Generated Particles preview" width="760">
+<img src="./mouse-generated-particles-preview.jpg" alt="Mouse Generated Particles interactive preview" width="760">
 
 <br><br>
 
@@ -256,7 +256,7 @@ Particles generated or influenced by mouse movement.
 </div>
 
 **Category:** Mouse / Particles  
-A pointer-reactive particle generator.
+Sweep the emitter around the canvas to leave drifting sparks. Press to scatter a wider burst.
 
 ---
 
@@ -264,17 +264,17 @@ A pointer-reactive particle generator.
 
 <div align="center">
 
-<img src="./particles-colliding-js-preview.png" alt="Particles Colliding JS preview" width="760">
+<img src="./particles-colliding-js-preview.jpg" alt="Particles Colliding JS interactive preview" width="760">
 
 <br><br>
 
 [![Repository](https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GustavoVitorS/Particles_Colliding_Js)
-[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge&logo=githubpages&logoColor=white)](https://gustavovitors.github.io/Particles_Colliding_Js/)
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge&logo=githubpages&logoColor=white)](https://gustavovitors.github.io/Particles-Colliding-Js/)
 
 </div>
 
 **Category:** Particles / Physics  
-Particles interacting through collision behavior.
+Send an impulse through bouncing discs. Drag to push them and adjust their travel speed.
 
 ---
 
@@ -282,7 +282,7 @@ Particles interacting through collision behavior.
 
 <div align="center">
 
-<img src="./rotating-particles-preview.png" alt="Rotating Particles preview" width="760">
+<img src="./rotating-particles-preview.jpg" alt="Rotating Particles interactive preview" width="760">
 
 <br><br>
 
@@ -292,7 +292,7 @@ Particles interacting through collision behavior.
 </div>
 
 **Category:** Particles / Motion  
-Particles rotating in organized or hypnotic movement.
+Move the orbit center and tap to tilt a rotating torus of individual beads.
 
 ---
 
@@ -300,7 +300,7 @@ Particles rotating in organized or hypnotic movement.
 
 <div align="center">
 
-<img src="./js-animation-circle-preview.png" alt="JS Animation Circle preview" width="760">
+<img src="./js-animation-circle-preview.jpg" alt="JS Animation Circle interactive preview" width="760">
 
 <br><br>
 
@@ -310,7 +310,7 @@ Particles rotating in organized or hypnotic movement.
 </div>
 
 **Category:** Geometry / Motion  
-A circular motion experiment built with JavaScript.
+Draw changing chords between the Earth and Venus orbits. Drag to rotate the plot and tap to change the chord colors.
 
 ---
 
@@ -318,17 +318,17 @@ A circular motion experiment built with JavaScript.
 
 <div align="center">
 
-<img src="./wave-lines-preview.png" alt="Wave Lines preview" width="760">
+<img src="./wave-lines-preview.jpg" alt="Wave Lines interactive preview" width="760">
 
 <br><br>
 
-[![Repository](https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GustavoVitorS/Wave-lines)
-[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge&logo=githubpages&logoColor=white)](https://gustavovitors.github.io/Wave-lines/)
+[![Repository](https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GustavoVitorS/wave-lines)
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge&logo=githubpages&logoColor=white)](https://gustavovitors.github.io/wave-lines/)
 
 </div>
 
 **Category:** Lines / Motion  
-Flowing wave-like line animation.
+Bend the wave field by dragging. Tap to reverse the phase of the crossing ribbons.
 
 ---
 
@@ -336,7 +336,7 @@ Flowing wave-like line animation.
 
 <div align="center">
 
-<img src="./lines-preview.png" alt="Lines preview" width="760">
+<img src="./lines-preview.jpg" alt="Lines interactive preview" width="760">
 
 <br><br>
 
@@ -346,7 +346,7 @@ Flowing wave-like line animation.
 </div>
 
 **Category:** Lines / Motion  
-A clean line-based motion experiment.
+Twist three linked lavender rings by dragging. Tap to change the weave and vary how tightly the strands wind.
 
 ---
 
@@ -392,7 +392,7 @@ Tap to release ink, drag to steer the currents or use several fingers to create 
 
 <div align="center">
 
-<img src="./fireball-preview.png" alt="Fireball preview" width="760">
+<img src="./fireball-preview.jpg" alt="Fireball interactive preview" width="760">
 
 <br><br>
 
@@ -402,7 +402,7 @@ Tap to release ink, drag to steer the currents or use several fingers to create 
 </div>
 
 **Category:** Energy  
-A fiery animated object with motion and glow.
+Pull back and release to launch a fireball. Hold to extend the flame and tap to scatter hot embers.
 
 ---
 
@@ -410,7 +410,7 @@ A fiery animated object with motion and glow.
 
 <div align="center">
 
-<img src="./sun-preview.png" alt="Sun preview" width="760">
+<img src="./sun-preview.jpg" alt="Sun interactive preview" width="760">
 
 <br><br>
 
@@ -420,7 +420,7 @@ A fiery animated object with motion and glow.
 </div>
 
 **Category:** Cosmic  
-A stylized animated sun with warmth and light effects.
+Drag the sun along the horizon. Tap to send a solar flare across a shifting polygonal sea.
 
 ---
 
@@ -428,17 +428,17 @@ A stylized animated sun with warmth and light effects.
 
 <div align="center">
 
-<img src="./black-hole-devouring-stars-preview.png" alt="Black Hole Devouring Stars preview" width="760">
+<img src="./black-hole-devouring-stars-preview.jpg" alt="Black Hole Devouring Stars interactive preview" width="760">
 
 <br><br>
 
-[![Repository](https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GustavoVitorS/Black-Hole-Devouring-Stars)
-[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge&logo=githubpages&logoColor=white)](https://gustavovitors.github.io/Black-Hole-Devouring-Stars/)
+[![Repository](https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GustavoVitorS/Black-hole-devouring-stars)
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge&logo=githubpages&logoColor=white)](https://gustavovitors.github.io/Black-hole-devouring-stars/)
 
 </div>
 
 **Category:** Space / Cosmic  
-A cosmic animation centered on a black hole consuming stars.
+Guide a black hole through a field of stars. Hold to accelerate infall and adjust the width of the accretion disc.
 
 ---
 
@@ -446,7 +446,7 @@ A cosmic animation centered on a black hole consuming stars.
 
 <div align="center">
 
-<img src="./traveling-through-hyperspace-v2-js-preview.png" alt="Traveling Through Hyperspace V2 preview" width="760">
+<img src="./traveling-through-hyperspace-v2-js-preview.jpg" alt="Traveling Through Hyperspace V2 interactive preview" width="760">
 
 <br><br>
 
@@ -456,7 +456,7 @@ A cosmic animation centered on a black hole consuming stars.
 </div>
 
 **Category:** Space / Motion  
-A high-speed hyperspace travel effect.
+Steer the vanishing point of the star tunnel. Hold for warp speed and adjust the length of the streaks.
 
 ---
 
@@ -464,17 +464,17 @@ A high-speed hyperspace travel effect.
 
 <div align="center">
 
-<img src="./movement-space-preview.png" alt="Movement Space preview" width="760">
+<img src="./movement-space-preview.jpg" alt="Movement Space interactive preview" width="760">
 
 <br><br>
 
-[![Repository](https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GustavoVitorS/Movement-Space)
-[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge&logo=githubpages&logoColor=white)](https://gustavovitors.github.io/Movement-Space/)
+[![Repository](https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GustavoVitorS/movement-space)
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge&logo=githubpages&logoColor=white)](https://gustavovitors.github.io/movement-space/)
 
 </div>
 
 **Category:** Space / Motion  
-Motion-based spatial animation.
+Pan through a drifting star field. Tap to reveal a constellation connecting the nearest bright stars.
 
 ---
 
@@ -482,7 +482,7 @@ Motion-based spatial animation.
 
 <div align="center">
 
-<img src="./js-dark-sphere-preview.png" alt="JS Dark Sphere preview" width="760">
+<img src="./js-dark-sphere-preview.jpg" alt="JS Dark Sphere interactive preview" width="760">
 
 <br><br>
 
@@ -492,7 +492,7 @@ Motion-based spatial animation.
 </div>
 
 **Category:** Sphere / Atmosphere  
-A dark sphere animation with depth and mood.
+Tilt a dark sphere wrapped in luminous orbital bands. Tap to change the plane of rotation.
 
 ---
 
@@ -500,7 +500,7 @@ A dark sphere animation with depth and mood.
 
 <div align="center">
 
-<img src="./blue-js-background-preview.png" alt="Blue JS Background preview" width="760">
+<img src="./blue-js-background-preview.jpg" alt="Blue JS Background interactive preview" width="760">
 
 <br><br>
 
@@ -510,7 +510,7 @@ A dark sphere animation with depth and mood.
 </div>
 
 **Category:** Background / Atmosphere  
-A blue-toned animated background built with JavaScript.
+Drag a lens through a packing of blue circles. Tap to switch the highlight color and vary the packing density.
 
 ---
 
@@ -518,17 +518,17 @@ A blue-toned animated background built with JavaScript.
 
 <div align="center">
 
-<img src="./infinity-hypnotize-preview.png" alt="Infinity Hypnotize preview" width="760">
+<img src="./infinity-hypnotize-preview.jpg" alt="Infinity Hypnotize interactive preview" width="760">
 
 <br><br>
 
 [![Repository](https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GustavoVitorS/Infinity-hypnotize)
-[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge&logo=githubpages&logoColor=white)](https://gustavovitors.github.io/Infinity-hypnotize/)
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge&logo=githubpages&logoColor=white)](https://gustavovitors.github.io/infinity-hypnotize/)
 
 </div>
 
 **Category:** Hypnotic / Loop  
-An infinity-style looping visual animation.
+Shift the optical center and tap to reverse the color sequence of the spiral disc.
 
 ---
 
@@ -536,17 +536,17 @@ An infinity-style looping visual animation.
 
 <div align="center">
 
-<img src="./hyponitic-rotation-preview.png" alt="Hyponitic Rotation preview" width="760">
+<img src="./hyponitic-rotation-preview.jpg" alt="Hyponitic Rotation interactive preview" width="760">
 
 <br><br>
 
 [![Repository](https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GustavoVitorS/Hyponitic_Rotation)
-[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge&logo=githubpages&logoColor=white)](https://gustavovitors.github.io/Hyponitic_Rotation/)
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge&logo=githubpages&logoColor=white)](https://gustavovitors.github.io/hyponitic-rotation/)
 
 </div>
 
 **Category:** Hypnotic / Rotation  
-A rotating visual experiment with hypnotic motion.
+Drag to tilt a rotating geometric iris. Tap to change the blade alignment.
 
 ---
 
@@ -572,7 +572,7 @@ Drag the clouds, reverse the wind or watch the sky shift from daylight to sunset
 
 <div align="center">
 
-<img src="./storm-preview.png" alt="Storm preview" width="760">
+<img src="./storm-preview.jpg" alt="Storm interactive preview" width="760">
 
 <br><br>
 
@@ -582,7 +582,7 @@ Drag the clouds, reverse the wind or watch the sky shift from daylight to sunset
 </div>
 
 **Category:** Weather / Atmosphere  
-A storm-themed animation with atmosphere and energy.
+Drag to shift the storm front and tap to trigger lightning. Adjust wind strength to change the drift of the cloud layers and the rain.
 
 ---
 
@@ -590,7 +590,7 @@ A storm-themed animation with atmosphere and energy.
 
 <div align="center">
 
-<img src="./stars-background-preview.png" alt="Stars Background preview" width="760">
+<img src="./stars-background-preview.jpg" alt="Stars Background interactive preview" width="760">
 
 <br><br>
 
@@ -600,7 +600,7 @@ A storm-themed animation with atmosphere and energy.
 </div>
 
 **Category:** Space / Background  
-A star-field background animation.
+Tap the night sky to launch a meteor from that position. Adjust the frequency of automatic shooting stars.
 
 ---
 
@@ -608,17 +608,17 @@ A star-field background animation.
 
 <div align="center">
 
-<img src="./brain-of-a-genius-preview.png" alt="Brain of a Genius preview" width="760">
+<img src="./brain-of-a-genius-preview.jpg" alt="Brain of a Genius interactive preview" width="760">
 
 <br><br>
 
-[![Repository](https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GustavoVitorS/Brain-of-a-Genius)
-[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge&logo=githubpages&logoColor=white)](https://gustavovitors.github.io/Brain-of-a-Genius/)
+[![Repository](https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GustavoVitorS/brain-of-a-genius)
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge&logo=githubpages&logoColor=white)](https://gustavovitors.github.io/brain-of-a-genius/)
 
 </div>
 
 **Category:** Concept / Abstract  
-A symbolic animated concept piece centered on intelligence and energy.
+Guide waves of neural activity through a double-lobed network. Tap to launch a signal across both hemispheres.
 
 ---
 
@@ -626,7 +626,7 @@ A symbolic animated concept piece centered on intelligence and energy.
 
 <div align="center">
 
-<img src="./vertical-explosion-preview.png" alt="Vertical Explosion preview" width="760">
+<img src="./vertical-explosion-preview.jpg" alt="Vertical Explosion interactive preview" width="760">
 
 <br><br>
 
@@ -636,7 +636,7 @@ A symbolic animated concept piece centered on intelligence and energy.
 </div>
 
 **Category:** Explosion / Motion  
-A vertical burst or explosion effect.
+Position a vertical fountain of sparks. Tap to launch an extra plume and tune its upward thrust.
 
 ---
 
@@ -646,17 +646,17 @@ A vertical burst or explosion effect.
 
 <div align="center">
 
-<img src="./baby-black-snakes-preview.png" alt="Baby Black Snakes preview" width="760">
+<img src="./baby-black-snakes-preview.jpg" alt="Baby Black Snakes interactive preview" width="760">
 
 <br><br>
 
-[![Repository](https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GustavoVitorS/Baby-Black-Snakes)
-[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge&logo=githubpages&logoColor=white)](https://gustavovitors.github.io/Baby-Black-Snakes/)
+[![Repository](https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GustavoVitorS/baby-black-snakes)
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge&logo=githubpages&logoColor=white)](https://gustavovitors.github.io/baby-black-snakes/)
 
 </div>
 
 **Category:** Creature / Motion  
-A playful creature-based animation with snake motion.
+Lead a school of tiny black snakes. Tap to scatter the group and change its size with the slider.
 
 ---
 
@@ -664,7 +664,7 @@ A playful creature-based animation with snake motion.
 
 <div align="center">
 
-<img src="./bacteria-animation-v2-preview.png" alt="Bacteria Animation V2 preview" width="760">
+<img src="./bacteria-animation-v2-preview.jpg" alt="Bacteria Animation V2 interactive preview" width="760">
 
 <br><br>
 
@@ -674,7 +674,7 @@ A playful creature-based animation with snake motion.
 </div>
 
 **Category:** Organic / Motion  
-An evolved bacteria-inspired animation.
+Drag a pair of attractors through a microscopic swirl. Tap to separate the two colonies and vary their orbital pull.
 
 ---
 
@@ -682,7 +682,7 @@ An evolved bacteria-inspired animation.
 
 <div align="center">
 
-<img src="./bacteria-animation-preview.png" alt="Bacteria Animation preview" width="760">
+<img src="./bacteria-animation-preview.jpg" alt="Bacteria Animation interactive preview" width="760">
 
 <br><br>
 
@@ -692,7 +692,7 @@ An evolved bacteria-inspired animation.
 </div>
 
 **Category:** Organic / Motion  
-An earlier bacteria-themed motion experiment.
+Guide translucent cells across a microscope slide. Tap to make the membranes swell and adjust colony size.
 
 ---
 
@@ -700,17 +700,17 @@ An earlier bacteria-themed motion experiment.
 
 <div align="center">
 
-<img src="./js-infinite-runner-preview.png" alt="JS Infinite Runner preview" width="760">
+<img src="./js-infinite-runner-preview.jpg" alt="JS Infinite Runner interactive preview" width="760">
 
 <br><br>
 
 [![Repository](https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GustavoVitorS/JS_Infinite_Runner)
-[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge&logo=githubpages&logoColor=white)](https://gustavovitors.github.io/JS_Infinite_Runner/)
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge&logo=githubpages&logoColor=white)](https://gustavovitors.github.io/JS-Infinite-Runner/)
 
 </div>
 
 **Category:** Game / Motion  
-An endless runner animation or playable experiment.
+Steer the original five-sided tunnel. Tap to change its lighting and hold to accelerate through the gates.
 
 ---
 
@@ -718,7 +718,7 @@ An endless runner animation or playable experiment.
 
 <div align="center">
 
-<img src="./falling-into-the-infinite-runner-preview.png" alt="Falling into the Infinite Runner preview" width="760">
+<img src="./falling-into-the-infinite-runner-preview.jpg" alt="Falling into the Infinite Runner interactive preview" width="760">
 
 <br><br>
 
@@ -728,7 +728,7 @@ An endless runner animation or playable experiment.
 </div>
 
 **Category:** Game / Motion  
-A motion experiment inspired by falling movement and runner aesthetics.
+Fall through a curving triangular shaft. Drag to bank the camera or tap to invert the descent.
 
 ---
 
@@ -736,7 +736,7 @@ A motion experiment inspired by falling movement and runner aesthetics.
 
 <div align="center">
 
-<img src="./cubes-and-gravity-preview.png" alt="Cubes and Gravity preview" width="760">
+<img src="./cubes-and-gravity-preview.jpg" alt="Cubes and Gravity interactive preview" width="760">
 
 <br><br>
 
@@ -746,7 +746,7 @@ A motion experiment inspired by falling movement and runner aesthetics.
 </div>
 
 **Category:** Physics / Motion  
-A gravity-based animation involving cubes.
+Throw tumbling cubes and tune gravity. Hold 1 for slow motion, 2 for zero gravity or 3 to reverse it.
 
 ---
 
@@ -754,17 +754,17 @@ A gravity-based animation involving cubes.
 
 <div align="center">
 
-<img src="./box-rgb-js-animation-preview.png" alt="Box RGB JS Animation preview" width="760">
+<img src="./box-rgb-js-animation-preview.jpg" alt="Box RGB JS Animation interactive preview" width="760">
 
 <br><br>
 
-[![Repository](https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GustavoVitorS/Box-RGB-JS-Animation)
-[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge&logo=githubpages&logoColor=white)](https://gustavovitors.github.io/Box-RGB-JS-Animation/)
+[![Repository](https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GustavoVitorS/Box-rgb-js-animation)
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge&logo=githubpages&logoColor=white)](https://gustavovitors.github.io/Box-rgb-js-animation/)
 
 </div>
 
 **Category:** RGB / Glow  
-A box animation using RGB lighting or glow effects.
+Turn the glowing RGB light box by dragging. Tap to rotate the color channels and tune the number of light pillars.
 
 ---
 
@@ -818,47 +818,45 @@ Animations-made-with-javascript/
 ├── al-rata-alada-preview.png
 ├── behind-the-mouse-preview.png
 ├── cloud-animation-preview.png
-├── simulation-purple-terminal-preview.png
-├── fireball-preview.png
-├── sun-preview.png
-├── brain-of-a-genius-preview.png
-├── particles-js-background-preview.png
-├── wave-lines-preview.png
-├── baby-black-snakes-preview.png
-├── rotating-particles-preview.png
-├── infinity-hypnotize-preview.png
-├── vertical-explosion-preview.png
-├── cubes-and-gravity-preview.png
-├── blue-js-background-preview.png
-├── hyponitic-rotation-preview.png
-├── traveling-through-hyperspace-v2-js-preview.png
-├── movement-space-preview.png
-├── no-signal-preview.png
-├── storm-preview.png
-├── particle-spinning-js-animation-preview.png
-├── color-particles-in-mouse-js-preview.png
-├── mouse-generated-particles-preview.png
-├── js-animation-circle-preview.png
-├── text-js-preview.png
-├── black-hole-devouring-stars-preview.png
-├── box-rgb-js-animation-preview.png
-├── particles-colliding-js-preview.png
-├── js-infinite-runner-preview.png
-├── js-dark-sphere-preview.png
-├── bacteria-animation-v2-preview.png
-├── falling-into-the-infinite-runner-preview.png
-├── bacteria-animation-preview.png
-├── stars-background-preview.png
-├── lines-preview.png
+├── simulation-purple-terminal-preview.jpg
+├── fireball-preview.jpg
+├── sun-preview.jpg
+├── brain-of-a-genius-preview.jpg
+├── particles-js-background-preview.jpg
+├── wave-lines-preview.jpg
+├── baby-black-snakes-preview.jpg
+├── rotating-particles-preview.jpg
+├── infinity-hypnotize-preview.jpg
+├── vertical-explosion-preview.jpg
+├── cubes-and-gravity-preview.jpg
+├── blue-js-background-preview.jpg
+├── hyponitic-rotation-preview.jpg
+├── traveling-through-hyperspace-v2-js-preview.jpg
+├── movement-space-preview.jpg
+├── no-signal-preview.jpg
+├── storm-preview.jpg
+├── particle-spinning-js-animation-preview.jpg
+├── color-particles-in-mouse-js-preview.jpg
+├── mouse-generated-particles-preview.jpg
+├── js-animation-circle-preview.jpg
+├── text-js-preview.jpg
+├── black-hole-devouring-stars-preview.jpg
+├── box-rgb-js-animation-preview.jpg
+├── particles-colliding-js-preview.jpg
+├── js-infinite-runner-preview.jpg
+├── js-dark-sphere-preview.jpg
+├── bacteria-animation-v2-preview.jpg
+├── falling-into-the-infinite-runner-preview.jpg
+├── bacteria-animation-preview.jpg
+├── stars-background-preview.jpg
+├── lines-preview.jpg
 ```
 
 ---
 
 ## 🖼️ About the Preview Images
 
-The preview images included in this hub are collection assets created to visually identify each project inside the repository.
-
-If you want to replace any preview later with a **real screenshot of the latest deployed version**, simply keep the same filename and upload the new image to the repository root. The README will continue to work without any further edits.
+The gallery uses browser captures. Select **Live Demo** to interact with each project. Each repository contains its own implementation and documentation.
 
 ---
 
