@@ -268,7 +268,7 @@ Sweep the emitter around the canvas to leave drifting sparks. Press to scatter a
 
 <br><br>
 
-[![Repository](https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GustavoVitorS/Particles_Colliding_Js)
+[![Repository](https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GustavoVitorS/Particles-Colliding-Js)
 [![Live Demo](https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge&logo=githubpages&logoColor=white)](https://gustavovitors.github.io/Particles-Colliding-Js/)
 
 </div>
